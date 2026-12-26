@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Video Trimmer - Analytics &amp; Export Settings">
+  <defs>
+    <linearGradient id="canvas-cycafevideotrimmerv3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050a18"/>
+      <stop offset="52%" stop-color="#08172c"/>
+      <stop offset="100%" stop-color="#070c1e"/>
+    </linearGradient>
+    <linearGradient id="accent-cycafevideotrimmerv3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="area-cycafevideotrimmerv3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="orb1-cycafevideotrimmerv3" cx="15%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2-cycafevideotrimmerv3" cx="88%" cy="84%" r="52%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#canvas-cycafevideotrimmerv3)"/>
+  <rect width="1280" height="720" fill="url(#orb1-cycafevideotrimmerv3)"/>
+  <rect width="1280" height="720" fill="url(#orb2-cycafevideotrimmerv3)"/>
+
+  <!-- Subtle dot grid -->
+  <g fill="#ffffff" fill-opacity="0.045">
+    <circle cx="32" cy="28" r="1"/><circle cx="84" cy="28" r="1"/><circle cx="136" cy="28" r="1"/><circle cx="188" cy="28" r="1"/><circle cx="240" cy="28" r="1"/><circle cx="292" cy="28" r="1"/><circle cx="344" cy="28" r="1"/><circle cx="396" cy="28" r="1"/><circle cx="448" cy="28" r="1"/><circle cx="500" cy="28" r="1"/><circle cx="552" cy="28" r="1"/><circle cx="604" cy="28" r="1"/><circle cx="656" cy="28" r="1"/><circle cx="708" cy="28" r="1"/><circle cx="760" cy="28" r="1"/><circle cx="812" cy="28" r="1"/><circle cx="864" cy="28" r="1"/><circle cx="916" cy="28" r="1"/><circle cx="968" cy="28" r="1"/><circle cx="1020" cy="28" r="1"/><circle cx="1072" cy="28" r="1"/><circle cx="1124" cy="28" r="1"/><circle cx="1176" cy="28" r="1"/><circle cx="1228" cy="28" r="1"/><circle cx="32" cy="88" r="1"/><circle cx="84" cy="88" r="1"/><circle cx="136" cy="88" r="1"/><circle cx="188" cy="88" r="1"/><circle cx="240" cy="88" r="1"/><circle cx="292" cy="88" r="1"/><circle cx="344" cy="88" r="1"/><circle cx="396" cy="88" r="1"/><circle cx="448" cy="88" r="1"/><circle cx="500" cy="88" r="1"/><circle cx="552" cy="88" r="1"/><circle cx="604" cy="88" r="1"/><circle cx="656" cy="88" r="1"/><circle cx="708" cy="88" r="1"/><circle cx="760" cy="88" r="1"/><circle cx="812" cy="88" r="1"/><circle cx="864" cy="88" r="1"/><circle cx="916" cy="88" r="1"/><circle cx="968" cy="88" r="1"/><circle cx="1020" cy="88" r="1"/><circle cx="1072" cy="88" r="1"/><circle cx="1124" cy="88" r="1"/><circle cx="1176" cy="88" r="1"/><circle cx="1228" cy="88" r="1"/><circle cx="32" cy="148" r="1"/><circle cx="84" cy="148" r="1"/><circle cx="136" cy="148" r="1"/><circle cx="188" cy="148" r="1"/><circle cx="240" cy="148" r="1"/><circle cx="292" cy="148" r="1"/><circle cx="344" cy="148" r="1"/><circle cx="396" cy="148" r="1"/><circle cx="448" cy="148" r="1"/><circle cx="500" cy="148" r="1"/><circle cx="552" cy="148" r="1"/><circle cx="604" cy="148" r="1"/><circle cx="656" cy="148" r="1"/><circle cx="708" cy="148" r="1"/><circle cx="760" cy="148" r="1"/><circle cx="812" cy="148" r="1"/><circle cx="864" cy="148" r="1"/><circle cx="916" cy="148" r="1"/><circle cx="968" cy="148" r="1"/><circle cx="1020" cy="148" r="1"/><circle cx="1072" cy="148" r="1"/><circle cx="1124" cy="148" r="1"/><circle cx="1176" cy="148" r="1"/><circle cx="1228" cy="148" r="1"/><circle cx="32" cy="208" r="1"/><circle cx="84" cy="208" r="1"/><circle cx="136" cy="208" r="1"/><circle cx="188" cy="208" r="1"/><circle cx="240" cy="208" r="1"/><circle cx="292" cy="208" r="1"/><circle cx="344" cy="208" r="1"/><circle cx="396" cy="208" r="1"/><circle cx="448" cy="208" r="1"/><circle cx="500" cy="208" r="1"/><circle cx="552" cy="208" r="1"/><circle cx="604" cy="208" r="1"/><circle cx="656" cy="208" r="1"/><circle cx="708" cy="208" r="1"/><circle cx="760" cy="208" r="1"/><circle cx="812" cy="208" r="1"/><circle cx="864" cy="208" r="1"/><circle cx="916" cy="208" r="1"/><circle cx="968" cy="208" r="1"/><circle cx="1020" cy="208" r="1"/><circle cx="1072" cy="208" r="1"/><circle cx="1124" cy="208" r="1"/><circle cx="1176" cy="208" r="1"/><circle cx="1228" cy="208" r="1"/><circle cx="32" cy="268" r="1"/><circle cx="84" cy="268" r="1"/><circle cx="136" cy="268" r="1"/><circle cx="188" cy="268" r="1"/><circle cx="240" cy="268" r="1"/><circle cx="292" cy="268" r="1"/><circle cx="344" cy="268" r="1"/><circle cx="396" cy="268" r="1"/><circle cx="448" cy="268" r="1"/><circle cx="500" cy="268" r="1"/><circle cx="552" cy="268" r="1"/><circle cx="604" cy="268" r="1"/><circle cx="656" cy="268" r="1"/><circle cx="708" cy="268" r="1"/><circle cx="760" cy="268" r="1"/><circle cx="812" cy="268" r="1"/><circle cx="864" cy="268" r="1"/><circle cx="916" cy="268" r="1"/><circle cx="968" cy="268" r="1"/><circle cx="1020" cy="268" r="1"/><circle cx="1072" cy="268" r="1"/><circle cx="1124" cy="268" r="1"/><circle cx="1176" cy="268" r="1"/><circle cx="1228" cy="268" r="1"/><circle cx="32" cy="328" r="1"/><circle cx="84" cy="328" r="1"/><circle cx="136" cy="328" r="1"/><circle cx="188" cy="328" r="1"/><circle cx="240" cy="328" r="1"/><circle cx="292" cy="328" r="1"/><circle cx="344" cy="328" r="1"/><circle cx="396" cy="328" r="1"/><circle cx="448" cy="328" r="1"/><circle cx="500" cy="328" r="1"/><circle cx="552" cy="328" r="1"/><circle cx="604" cy="328" r="1"/><circle cx="656" cy="328" r="1"/><circle cx="708" cy="328" r="1"/><circle cx="760" cy="328" r="1"/><circle cx="812" cy="328" r="1"/><circle cx="864" cy="328" r="1"/><circle cx="916" cy="328" r="1"/><circle cx="968" cy="328" r="1"/><circle cx="1020" cy="328" r="1"/><circle cx="1072" cy="328" r="1"/><circle cx="1124" cy="328" r="1"/><circle cx="1176" cy="328" r="1"/><circle cx="1228" cy="328" r="1"/><circle cx="32" cy="388" r="1"/><circle cx="84" cy="388" r="1"/><circle cx="136" cy="388" r="1"/><circle cx="188" cy="388" r="1"/><circle cx="240" cy="388" r="1"/><circle cx="292" cy="388" r="1"/><circle cx="344" cy="388" r="1"/><circle cx="396" cy="388" r="1"/><circle cx="448" cy="388" r="1"/><circle cx="500" cy="388" r="1"/><circle cx="552" cy="388" r="1"/><circle cx="604" cy="388" r="1"/><circle cx="656" cy="388" r="1"/><circle cx="708" cy="388" r="1"/><circle cx="760" cy="388" r="1"/><circle cx="812" cy="388" r="1"/><circle cx="864" cy="388" r="1"/><circle cx="916" cy="388" r="1"/><circle cx="968" cy="388" r="1"/><circle cx="1020" cy="388" r="1"/><circle cx="1072" cy="388" r="1"/><circle cx="1124" cy="388" r="1"/><circle cx="1176" cy="388" r="1"/><circle cx="1228" cy="388" r="1"/><circle cx="32" cy="448" r="1"/><circle cx="84" cy="448" r="1"/><circle cx="136" cy="448" r="1"/><circle cx="188" cy="448" r="1"/><circle cx="240" cy="448" r="1"/><circle cx="292" cy="448" r="1"/><circle cx="344" cy="448" r="1"/><circle cx="396" cy="448" r="1"/><circle cx="448" cy="448" r="1"/><circle cx="500" cy="448" r="1"/><circle cx="552" cy="448" r="1"/><circle cx="604" cy="448" r="1"/><circle cx="656" cy="448" r="1"/><circle cx="708" cy="448" r="1"/><circle cx="760" cy="448" r="1"/><circle cx="812" cy="448" r="1"/><circle cx="864" cy="448" r="1"/><circle cx="916" cy="448" r="1"/><circle cx="968" cy="448" r="1"/><circle cx="1020" cy="448" r="1"/><circle cx="1072" cy="448" r="1"/><circle cx="1124" cy="448" r="1"/><circle cx="1176" cy="448" r="1"/><circle cx="1228" cy="448" r="1"/><circle cx="32" cy="508" r="1"/><circle cx="84" cy="508" r="1"/><circle cx="136" cy="508" r="1"/><circle cx="188" cy="508" r="1"/><circle cx="240" cy="508" r="1"/><circle cx="292" cy="508" r="1"/><circle cx="344" cy="508" r="1"/><circle cx="396" cy="508" r="1"/><circle cx="448" cy="508" r="1"/><circle cx="500" cy="508" r="1"/><circle cx="552" cy="508" r="1"/><circle cx="604" cy="508" r="1"/><circle cx="656" cy="508" r="1"/><circle cx="708" cy="508" r="1"/><circle cx="760" cy="508" r="1"/><circle cx="812" cy="508" r="1"/><circle cx="864" cy="508" r="1"/><circle cx="916" cy="508" r="1"/><circle cx="968" cy="508" r="1"/><circle cx="1020" cy="508" r="1"/><circle cx="1072" cy="508" r="1"/><circle cx="1124" cy="508" r="1"/><circle cx="1176" cy="508" r="1"/><circle cx="1228" cy="508" r="1"/><circle cx="32" cy="568" r="1"/><circle cx="84" cy="568" r="1"/><circle cx="136" cy="568" r="1"/><circle cx="188" cy="568" r="1"/><circle cx="240" cy="568" r="1"/><circle cx="292" cy="568" r="1"/><circle cx="344" cy="568" r="1"/><circle cx="396" cy="568" r="1"/><circle cx="448" cy="568" r="1"/><circle cx="500" cy="568" r="1"/><circle cx="552" cy="568" r="1"/><circle cx="604" cy="568" r="1"/><circle cx="656" cy="568" r="1"/><circle cx="708" cy="568" r="1"/><circle cx="760" cy="568" r="1"/><circle cx="812" cy="568" r="1"/><circle cx="864" cy="568" r="1"/><circle cx="916" cy="568" r="1"/><circle cx="968" cy="568" r="1"/><circle cx="1020" cy="568" r="1"/><circle cx="1072" cy="568" r="1"/><circle cx="1124" cy="568" r="1"/><circle cx="1176" cy="568" r="1"/><circle cx="1228" cy="568" r="1"/><circle cx="32" cy="628" r="1"/><circle cx="84" cy="628" r="1"/><circle cx="136" cy="628" r="1"/><circle cx="188" cy="628" r="1"/><circle cx="240" cy="628" r="1"/><circle cx="292" cy="628" r="1"/><circle cx="344" cy="628" r="1"/><circle cx="396" cy="628" r="1"/><circle cx="448" cy="628" r="1"/><circle cx="500" cy="628" r="1"/><circle cx="552" cy="628" r="1"/><circle cx="604" cy="628" r="1"/><circle cx="656" cy="628" r="1"/><circle cx="708" cy="628" r="1"/><circle cx="760" cy="628" r="1"/><circle cx="812" cy="628" r="1"/><circle cx="864" cy="628" r="1"/><circle cx="916" cy="628" r="1"/><circle cx="968" cy="628" r="1"/><circle cx="1020" cy="628" r="1"/><circle cx="1072" cy="628" r="1"/><circle cx="1124" cy="628" r="1"/><circle cx="1176" cy="628" r="1"/><circle cx="1228" cy="628" r="1"/><circle cx="32" cy="688" r="1"/><circle cx="84" cy="688" r="1"/><circle cx="136" cy="688" r="1"/><circle cx="188" cy="688" r="1"/><circle cx="240" cy="688" r="1"/><circle cx="292" cy="688" r="1"/><circle cx="344" cy="688" r="1"/><circle cx="396" cy="688" r="1"/><circle cx="448" cy="688" r="1"/><circle cx="500" cy="688" r="1"/><circle cx="552" cy="688" r="1"/><circle cx="604" cy="688" r="1"/><circle cx="656" cy="688" r="1"/><circle cx="708" cy="688" r="1"/><circle cx="760" cy="688" r="1"/><circle cx="812" cy="688" r="1"/><circle cx="864" cy="688" r="1"/><circle cx="916" cy="688" r="1"/><circle cx="968" cy="688" r="1"/><circle cx="1020" cy="688" r="1"/><circle cx="1072" cy="688" r="1"/><circle cx="1124" cy="688" r="1"/><circle cx="1176" cy="688" r="1"/><circle cx="1228" cy="688" r="1"/>
+  </g>
+
+  <!-- App window shell -->
+  <rect x="20" y="20" width="1240" height="680" rx="20" fill="#091024" fill-opacity="0.88" stroke="#6384ff" stroke-opacity="0.2" stroke-width="1.2"/>
+
+  <!-- Window top bar -->
+  <rect x="20" y="20" width="1240" height="52" rx="20" fill="#0d1630" fill-opacity="0.92"/>
+  <rect x="20" y="52" width="1240" height="20" fill="#0d1630" fill-opacity="0.92"/>
+  <line x1="20" y1="72" x2="1260" y2="72" stroke="#6384ff" stroke-opacity="0.16" stroke-width="1"/>
+  <circle cx="48" cy="46" r="6" fill="#ef4444" opacity="0.88"/>
+  <circle cx="68" cy="46" r="6" fill="#f59e0b" opacity="0.88"/>
+  <circle cx="88" cy="46" r="6" fill="#10b981" opacity="0.88"/>
+  <text x="116" y="51" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#e2e8f0">Video Trimmer</text>
+  <text x="242" y="51" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#64748b">•  Analytics &amp; Export Settings</text>
+
+  <!-- Top bar search & status pill -->
+  <rect x="860" y="34" width="248" height="26" rx="13" fill="#070d20" stroke="#6384ff" stroke-opacity="0.22" stroke-width="1"/>
+  <text x="878" y="51" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#64748b">Search Video Trimmer...  Ctrl+K</text>
+  <rect x="1120" y="34" width="118" height="26" rx="13" fill="url(#accent-cycafevideotrimmerv3)"/>
+  <text x="1179" y="51" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#ffffff">Cycafe Verified</text>
+
+  <!-- Sidebar -->
+  <rect x="20" y="72" width="212" height="628" fill="#070e21" fill-opacity="0.72"/>
+  <line x1="232" y1="72" x2="232" y2="700" stroke="#6384ff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="42" y="102" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#64748b" letter-spacing="1.2">MEDIA</text>
+  
+        <g>
+          
+          <circle cx="48" cy="127" r="4.5" fill="#475569"/>
+          <text x="64" y="132" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#94a3b8">Timeline</text>
+        </g>
+        <g>
+          
+          <circle cx="48" cy="171" r="4.5" fill="#475569"/>
+          <text x="64" y="176" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#94a3b8">Media Bin</text>
+        </g>
+        <g>
+          
+          <circle cx="48" cy="215" r="4.5" fill="#475569"/>
+          <text x="64" y="220" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#94a3b8">Subtitles</text>
+        </g>
+        <g>
+          
+          <circle cx="48" cy="259" r="4.5" fill="#475569"/>
+          <text x="64" y="264" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#94a3b8">Audio</text>
+        </g>
+        <g>
+          
+          <circle cx="48" cy="303" r="4.5" fill="#475569"/>
+          <text x="64" y="308" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#94a3b8">Filters</text>
+        </g>
+        <g>
+          <rect x="28" y="330" width="184" height="34" rx="10" fill="#0ea5e9" fill-opacity="0.24" stroke="#38bdf8" stroke-opacity="0.42" stroke-width="1"/>
+          <circle cx="48" cy="347" r="4.5" fill="#38bdf8"/>
+          <text x="64" y="352" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#f8fafc">Export</text>
+        </g>
+
+  <!-- Sidebar bottom card -->
+  <rect x="34" y="592" width="184" height="86" rx="14" fill="#101b3a" stroke="#6384ff" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="48" y="618" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#e2e8f0">Cloud Sync Active</text>
+  <text x="48" y="636" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#94a3b8">cycafe.in • v2.4 Ready</text>
+  <rect x="48" y="650" width="156" height="6" rx="3" fill="#1e293b"/>
+  <rect x="48" y="650" width="116" height="6" rx="3" fill="url(#accent-cycafevideotrimmerv3)"/>
+
+  <!-- Main workspace -->
+  
+      <text x="264" y="114" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Export &amp; Preferences</text>
+      <text x="264" y="138" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" fill="#94a3b8">Tune quality, sync rules, and inspect release integrity</text>
+
+      
+            <rect x="264" y="164" width="308" height="106" rx="16" fill="#0d1633" stroke="#6384ff" stroke-opacity="0.18"/>
+            <text x="286" y="194" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94a3b8">Weekly Growth</text>
+            <text x="286" y="232" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">+32.4%</text>
+            <text x="286" y="254" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#64748b">Consistent velocity</text>
+            <rect x="592" y="164" width="308" height="106" rx="16" fill="#0d1633" stroke="#6384ff" stroke-opacity="0.18"/>
+            <text x="614" y="194" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94a3b8">Reliability</text>
+            <text x="614" y="232" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#f8fafc">99.98%</text>
+            <text x="614" y="254" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#64748b">Zero crashes reported</text>
+            <rect x="920" y="164" width="308" height="106" rx="16" fill="#0d1633" stroke="#6384ff" stroke-opacity="0.18"/>
+            <text x="942" y="194" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12.5" fill="#94a3b8">Security Scan</text>
+            <text x="942" y="232" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#34d399">Clean</text>
+            <text x="942" y="254" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#64748b">SHA-256 verified</text>
+
+      <!-- Preferences card -->
+      <rect x="264" y="292" width="548" height="372" rx="18" fill="#0d1633" stroke="#6384ff" stroke-opacity="0.18"/>
+      <text x="292" y="328" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">System Settings</text>
+      
+            <rect x="290" y="352" width="496" height="60" rx="12" fill="#101b3d" stroke="#6384ff" stroke-opacity="0.12"/>
+            <text x="310" y="377" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9">Automatic Cloud Backup</text>
+            <text x="310" y="396" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">Sync encrypted workspace snapshots daily</text>
+            <rect x="724" y="370" width="44" height="24" rx="12" fill="url(#accent-cycafevideotrimmerv3)"/>
+            <circle cx="756" cy="382" r="9" fill="#ffffff"/>
+            <rect x="290" y="426" width="496" height="60" rx="12" fill="#101b3d" stroke="#6384ff" stroke-opacity="0.12"/>
+            <text x="310" y="451" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9">Hardware Acceleration</text>
+            <text x="310" y="470" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">Use GPU pipeline for faster rendering</text>
+            <rect x="724" y="444" width="44" height="24" rx="12" fill="url(#accent-cycafevideotrimmerv3)"/>
+            <circle cx="756" cy="456" r="9" fill="#ffffff"/>
+            <rect x="290" y="500" width="496" height="60" rx="12" fill="#101b3d" stroke="#6384ff" stroke-opacity="0.12"/>
+            <text x="310" y="525" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9">Anonymous Diagnostics</text>
+            <text x="310" y="544" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">Help improve performance without PII</text>
+            <rect x="724" y="518" width="44" height="24" rx="12" fill="#334155"/>
+            <circle cx="736" cy="530" r="9" fill="#ffffff"/>
+            <rect x="290" y="574" width="496" height="60" rx="12" fill="#101b3d" stroke="#6384ff" stroke-opacity="0.12"/>
+            <text x="310" y="599" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9">High Contrast Mode</text>
+            <text x="310" y="618" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#94a3b8">Boost border and label legibility</text>
+            <rect x="724" y="592" width="44" height="24" rx="12" fill="url(#accent-cycafevideotrimmerv3)"/>
+            <circle cx="756" cy="604" r="9" fill="#ffffff"/>
+
+      <!-- Export & trend card -->
+      <rect x="836" y="292" width="394" height="372" rx="18" fill="#0d1633" stroke="#6384ff" stroke-opacity="0.18"/>
+      <text x="862" y="328" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Usage Trend</text>
+      <path d="M862 480 L912 456 L962 468 L1012 422 L1062 434 L1112 392 L1162 380 L1202 358 L1202 510 L862 510 Z" fill="url(#area-cycafevideotrimmerv3)"/>
+      <path d="M862 480 L912 456 L962 468 L1012 422 L1062 434 L1112 392 L1162 380 L1202 358" fill="none" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="862" y="532" width="340" height="54" rx="12" fill="#101b3d" stroke="#10b981" stroke-opacity="0.3"/>
+      <text x="882" y="556" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#34d399">Verified by Cycafe Store</text>
+      <text x="882" y="574" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" fill="#94a3b8">sha256: 8f9c2a…d4e17b</text>
+      <rect x="862" y="600" width="340" height="40" rx="12" fill="url(#accent-cycafevideotrimmerv3)"/>
+      <text x="1032" y="625" text-anchor="middle" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Download Full Report (.json)</text>
+    
+</svg>

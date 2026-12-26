@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Music Player icon">
+  <defs>
+    <linearGradient id="bg-cycafemusicplayer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <radialGradient id="glow-cycafemusicplayer" cx="24%" cy="14%" r="72%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </radialGradient>
+    <linearGradient id="rim-cycafemusicplayer" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg-cycafemusicplayer)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#glow-cycafemusicplayer)"/>
+  <rect x="5" y="5" width="118" height="118" rx="27" fill="none" stroke="url(#rim-cycafemusicplayer)" stroke-width="2"/>
+  
+        <g transform="translate(22,22)">
+          <circle cx="42" cy="42" r="38" fill="#ffffff" fill-opacity="0.14"/>
+          <rect x="16" y="38" width="8" height="24" rx="4" fill="#ffffff"/>
+          <rect x="30" y="20" width="8" height="50" rx="4" fill="#ffffff"/>
+          <rect x="44" y="28" width="8" height="36" rx="4" fill="#f5d0fe"/>
+          <rect x="58" y="14" width="8" height="56" rx="4" fill="#ffffff"/>
+          <circle cx="42" cy="42" r="38" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3"/>
+        </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Video Trimmer icon">
+  <defs>
+    <linearGradient id="bg-cycafevideotrimmer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="glow-cycafevideotrimmer" cx="24%" cy="14%" r="72%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </radialGradient>
+    <linearGradient id="rim-cycafevideotrimmer" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg-cycafevideotrimmer)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#glow-cycafevideotrimmer)"/>
+  <rect x="5" y="5" width="118" height="118" rx="27" fill="none" stroke="url(#rim-cycafevideotrimmer)" stroke-width="2"/>
+  
+        <g transform="translate(20,24)">
+          <rect x="0" y="6" width="88" height="68" rx="14" fill="#ffffff" fill-opacity="0.18" stroke="#ffffff" stroke-width="4.5"/>
+          <path d="M36 24l26 16-26 16V24z" fill="#ffffff"/>
+          <rect x="14" y="60" width="60" height="5" rx="2.5" fill="#ffffff" opacity="0.4"/>
+          <rect x="14" y="60" width="32" height="5" rx="2.5" fill="#38bdf8"/>
+          <circle cx="46" cy="62.5" r="4" fill="#fff"/>
+        </g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Image Editor icon">
+  <defs>
+    <linearGradient id="bg-cycafeimageeditor" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="glow-cycafeimageeditor" cx="24%" cy="14%" r="72%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </radialGradient>
+    <linearGradient id="rim-cycafeimageeditor" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg-cycafeimageeditor)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#glow-cycafeimageeditor)"/>
+  <rect x="5" y="5" width="118" height="118" rx="27" fill="none" stroke="url(#rim-cycafeimageeditor)" stroke-width="2"/>
+  
+        <g transform="translate(24,26)">
+          <rect x="0" y="0" width="80" height="76" rx="14" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-width="5"/>
+          <circle cx="24" cy="24" r="9" fill="#fde047"/>
+          <path d="M8 62l22-24 14 15 11-11 17 20H8z" fill="#ffffff" fill-opacity="0.95"/>
+          <path d="M62 8l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#ffffff"/>
+        </g>
+</svg>

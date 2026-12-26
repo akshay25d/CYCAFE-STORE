@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Apex Racing icon">
+  <defs>
+    <linearGradient id="bg-cycaferacing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+    <radialGradient id="glow-cycaferacing" cx="24%" cy="14%" r="72%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </radialGradient>
+    <linearGradient id="rim-cycaferacing" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg-cycaferacing)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#glow-cycaferacing)"/>
+  <rect x="5" y="5" width="118" height="118" rx="27" fill="none" stroke="url(#rim-cycaferacing)" stroke-width="2"/>
+  
+        <g transform="translate(18,28)">
+          <path d="M10 46c4-14 14-26 30-28h18c16 2 24 14 28 28H10z" fill="#ffffff" fill-opacity="0.95"/>
+          <path d="M26 24h28l8 12H20z" fill="#1e1b4b" fill-opacity="0.75"/>
+          <rect x="4" y="42" width="84" height="14" rx="7" fill="#ffffff"/>
+          <circle cx="24" cy="56" r="11" fill="#0f172a" stroke="#ffffff" stroke-width="4"/>
+          <circle cx="68" cy="56" r="11" fill="#0f172a" stroke="#ffffff" stroke-width="4"/>
+          <path d="M8 10h26M2 20h18" stroke="#fef08a" stroke-width="4.5" stroke-linecap="round"/>
+          <circle cx="80" cy="48" r="3" fill="#ef4444"/>
+        </g>
+</svg>
